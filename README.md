@@ -9,3 +9,6 @@ For example, it makes it easy to define new parameters for users to set in the `
 Documentation is generally provided in files called `FRAMEWORK.txt`.
 Here, these are compiled using Doxygen and published on the Github pages.
 You are therefore encouraged to continue reading there if you are interested in learning more!
+
+# References
+D. Massaro, A. Peplinski, R. Stanly,  S. Mirzareza, V. Lupi, T. Mukha, &  P. Schlatter (2024). A comprehensive framework to enhance numerical simulations in the spectral-element code Nek5000. Computer Physics Communications, 302, 109249. https://doi.org/10.1016/j.cpc.2024.109249

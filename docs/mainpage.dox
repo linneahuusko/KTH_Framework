@@ -71,6 +71,8 @@ It requires doxygen 1.8.11 or newer and the dot tool from [Graphviz] (http://www
 All files required by doxygen are located under ./docs/. It includes configuration file (Doxyfile), bibliography
 (doxy.bib) and web pages contents (mainpage.dox). 
 
+@section reference References
+To reference the KTH framework, please cite this article @cite KTHframework
 
 
 
